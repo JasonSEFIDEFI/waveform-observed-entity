@@ -1,7 +1,9 @@
 # Waveform & Observed Entity Simulator  
 ### SEFI/DEFI Geometric Field Engine
 
-This project demonstrates a geometric interpretation of field behavior using:
+This interactive visualization illustrates a proposed geometric model. Its simulated tension and collapse threshold are design rules for the visualization.
+
+The controls use:
 
 - **SEFI** — Single Entity Field Interpretation (global field geometry)  
 - **DEFI** — Dynamic Entity Field Integration (localized distortion)  
@@ -23,4 +25,9 @@ As the entity approaches the waveform, curvature increases, tension rises, and w
 - `ControlSlider.jsx` — UI sliders  
 - `SEFIDEFI_PhysicsEngine.js` — geometric physics engine  
 
-## Install
+## Run locally
+
+```sh
+npm install
+npm run dev
+```
