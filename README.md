@@ -1,11 +1,16 @@
 # Waveform & Observed Entity Simulator  
 ### SEFI/DEFI Geometric Field Engine
 
+**SEFI Research — Scientific Engineering and Field Integration**
+
+Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+
+
 This interactive visualization illustrates a proposed geometric model. Its simulated tension and collapse threshold are design rules for the visualization.
 
 The controls use:
 
-- **SEFI** — Single Entity Field Interpretation (global field geometry)  
+- **SEFI (original model)** — Single Entity Field Interpretation (global field geometry)  
 - **DEFI** — Dynamic Entity Field Integration (localized distortion)  
 
 The waveform represents the global field mode.  
