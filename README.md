@@ -1,4 +1,11 @@
 # Waveform & Observed Entity Simulator  
+
+## Research context — December 2026
+
+Historical visualization; its collapse rule is not derived or validated by the current foundational results.
+
+[Current mathematical roadmap](https://github.com/JasonSEFIDEFI/SEFI-PY/pull/14) · [Published foundational milestone](https://github.com/JasonSEFIDEFI/SEFI-PY/blob/0f573a96e0842ef78ec21064ded28ec2c9f3242f/research/foundational_audit/CP098/CHECKPOINT_R29FB_2026-12-01.md)
+
 ### SEFI/DEFI Geometric Field Engine
 
 **SEFI Research — Scientific Engineering and Field Integration**
